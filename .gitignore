@@ -1,0 +1,39 @@
+# --- Environnement virtuel ---
+.venv/
+venv/
+ENV/
+bin/
+lib/
+develop-eggs/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# --- IDE (PyCharm, VS Code) ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Données et Modèles (Lourd/Local) ---
+# On ne suit jamais les poids des modèles ou les datasets bruts
+Output/
+TrainedModels/
+data/
+datasets/
+*.pth
+*.pt
+*.onnx
+
+# --- Logs et Visualisation ---
+runs/
+logs/
+.tensorboard/
+
+# --- OS ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,85 @@
+2025-06-18 13:54:12 - INFO - Namespace(test=True, device='cpu', device_ids=None, gen_model='g_multivanilla', dis_model='d_vanilla', min_features=32, max_features=32, num_blocks=5, kernel_size=3, padding=0, root='images/balloons.png', min_size=25, max_size=250, scale_factor_init=0.6, noise_weight=0.1, batch_size=1, crop_size=0, num_steps=3, lr=0.0005, gen_betas=[0.5, 0.9], dis_betas=[0.5, 0.9], num_critic=1, step_size=2000, gamma=0.1, penalty_weight=0.1, reconstruction_weight=10.0, adversarial_weight=1.0, seed=11028, print_every=200, eval_every=100, results_dir='./results', save='2025-06-18_13-54-12', evaluation=False, model_to_load='', amps_to_load='', use_tb=False, save_path='./results/2025-06-18_13-54-12')
+2025-06-18 13:54:12 - INFO - MultiVanilla(
+  (curr): Vanilla(
+    (features): Sequential(
+      (0): BasicBlock(
+        (conv): Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1))
+        (batch_norm): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (lrelu): LeakyReLU(negative_slope=0.2, inplace=True)
+      )
+      (1): BasicBlock(
+        (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))
+        (batch_norm): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (lrelu): LeakyReLU(negative_slope=0.2, inplace=True)
+      )
+      (2): BasicBlock(
+        (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))
+        (batch_norm): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (lrelu): LeakyReLU(negative_slope=0.2, inplace=True)
+      )
+      (3): BasicBlock(
+        (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))
+        (batch_norm): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+        (lrelu): LeakyReLU(negative_slope=0.2, inplace=True)
+      )
+    )
+    (features_to_image): Sequential(
+      (0): Conv2d(32, 3, kernel_size=(3, 3), stride=(1, 1))
+      (1): Tanh()
+    )
+  )
+  (prev): Module()
+)
+2025-06-18 13:54:12 - INFO - Vanilla(
+  (features): Sequential(
+    (0): BasicBlock(
+      (conv): Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1))
+      (batch_norm): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (lrelu): LeakyReLU(negative_slope=0.2, inplace=True)
+    )
+    (1): BasicBlock(
+      (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))
+      (batch_norm): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (lrelu): LeakyReLU(negative_slope=0.2, inplace=True)
+    )
+    (2): BasicBlock(
+      (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))
+      (batch_norm): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (lrelu): LeakyReLU(negative_slope=0.2, inplace=True)
+    )
+    (3): BasicBlock(
+      (conv): Conv2d(32, 32, kernel_size=(3, 3), stride=(1, 1))
+      (batch_norm): BatchNorm2d(32, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (lrelu): LeakyReLU(negative_slope=0.2, inplace=True)
+    )
+  )
+  (classifier): Conv2d(32, 1, kernel_size=(3, 3), stride=(1, 1))
+)
+2025-06-18 13:54:12 - INFO - Number of parameters in generator: 29763
+2025-06-18 13:54:12 - INFO - Number of parameters in discriminator: 29185
+2025-06-18 13:54:12 - INFO - 
+Scale #1
+2025-06-18 13:54:17 - INFO - Iteration 0, D: 0.036980, D_r: 0.000000, D_f: 0.005186, D_gp: 0.317942, G: 1.53564, G_recon: 0.14912, G_adv: 0.04443
+2025-06-18 13:54:27 - INFO - 
+Scale #2
+2025-06-18 13:54:30 - INFO - Iteration 0, D: 0.034218, D_r: 0.000000, D_f: 0.010979, D_gp: 0.232390, G: 1.48677, G_recon: 0.14125, G_adv: 0.07429
+2025-06-18 13:54:41 - INFO - 
+Scale #3
+2025-06-18 13:54:44 - INFO - Iteration 0, D: 0.030039, D_r: 0.000000, D_f: 0.010529, D_gp: 0.195103, G: 1.28637, G_recon: 0.12101, G_adv: 0.07625
+2025-06-18 13:54:56 - INFO - 
+Scale #4
+2025-06-18 13:55:00 - INFO - Iteration 0, D: 0.053856, D_r: 0.000000, D_f: 0.036232, D_gp: 0.176242, G: 1.34626, G_recon: 0.13410, G_adv: 0.00529
+2025-06-18 13:55:11 - INFO - 
+Scale #5
+2025-06-18 13:55:16 - INFO - Iteration 0, D: 0.954557, D_r: 0.000000, D_f: 0.922120, D_gp: 0.324362, G: 3.14281, G_recon: 0.32792, G_adv: -0.13638
+2025-06-18 13:55:29 - INFO - 
+Scale #6
+2025-06-18 13:55:35 - INFO - Iteration 0, D: 0.907945, D_r: 0.000000, D_f: 0.867074, D_gp: 0.408708, G: 1.48428, G_recon: 0.15669, G_adv: -0.08266
+2025-06-18 13:55:52 - INFO - 
+Scales:
+2025-06-18 13:55:52 - INFO - s0, size: 25x34, amp: 1.000
+2025-06-18 13:55:52 - INFO - s1, size: 38x50, amp: 0.026
+2025-06-18 13:55:52 - INFO - s2, size: 56x75, amp: 0.028
+2025-06-18 13:55:52 - INFO - s3, size: 84x112, amp: 0.030
+2025-06-18 13:55:52 - INFO - s4, size: 125x167, amp: 0.033
+2025-06-18 13:55:52 - INFO - s5, size: 186x248, amp: 0.036
